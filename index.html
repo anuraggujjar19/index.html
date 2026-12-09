@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>रणजीत एवं दिव्या | Ranjeet &amp; Divya — शुभ सगाई समारोह निमंत्रण</title>
+    
+    <!-- Google Fonts for Royal Devanagari Hindi & English Serif Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=Noto+Serif+Devanagari:wght@400;500;600;700;800&family=Rozha+One&display=swap" rel="stylesheet">
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        ivory: '#FCF8F2',
+                        ivoryDark: '#F5ECE0',
+                        champagne: '#D4AF37',
+                        champagneLight: '#F3E5AB',
+                        champagneDark: '#997A15',
+                        dustyRose: '#D8A39D',
+                        roseDeep: '#B5736C',
+                        maroon: '#6E1423',
+                        maroonDark: '#4A0B16',
+                        charcoal: '#2D2424'
+                    },
+                    fontFamily: {
+                        rozha: ['"Rozha One"', '"Cinzel Decorative"', 'serif'],
+                        cinzel: ['"Cinzel Decorative"', '"Rozha One"', 'serif'],
+                        devanagari: ['"Noto Serif Devanagari"', '"Cormorant Garamond"', 'serif'],
+                        cormorant: ['"Cormorant Garamond"', '"Noto Serif Devanagari"', 'serif']
+                    },
+                    boxShadow: {
+                        'royal': '0 10px 35px -5px rgba(110, 20, 35, 0.15), 0 4px 15px -3px rgba(212, 175, 55, 0.25)',
+                        'gold-glow': '0 0 25px rgba(212, 175, 55, 0.45)'
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Royal Styling & Single-Line Responsive Rules */
+        * {
+            -webkit-tap-highlight-color: transparent;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            margin: 0;
+            padding: 0;
+            background-color: #1F1215;
+            color: #2D2424;
+            font-family: 'Noto Serif Devanagari', 'Cormorant Garamond', serif;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        body.lang-en {
+            font-family: 'Cormorant Garamond', 'Noto Serif Devanagari', serif;
+        }
+
+        /* Single-Line Full Name & Work Title Utilities (Zero Mid-Name or Mid-Title Wrap) */
+        .nowrap-name {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: clamp(0.76rem, 3.45vw, 0.96rem);
+            line-height: 1.35;
+        }
+
+        .nowrap-title {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: clamp(0.66rem, 2.95vw, 0.84rem);
+            line-height: 1.35;
+        }
+
+        .nowrap-designation-banner {
+            display: inline-block;
+            white-space: nowrap;
+            font-size: clamp(0.62rem, 2.75vw, 0.78rem);
+            line-height: 1.35;
+        }
+
+        /* Subtle Marble / Silk Ivory Texture */
+        .royal-paper-bg {
+            background-color: #FCF8F2;
+            background-image: 
+                radial-gradient(circle at 15% 20%, rgba(216, 163, 157, 0.14) 0%, transparent 45%),
+                radial-gradient(circle at 85% 35%, rgba(212, 175, 55, 0.12) 0%, transparent 50%),
+                radial-gradient(circle at 50% 80%, rgba(110, 20, 35, 0.06) 0%, transparent 55%),
+                repeating-linear-gradient(45deg, rgba(212, 175, 55, 0.025) 0px, rgba(212, 175, 55, 0.025) 1px, transparent 1px, transparent 12px);
+        }
+
+        /* Gold Foil Shimmer Text */
+        .gold-foil-text {
+            background: linear-gradient(135deg, #8E6914 0%, #D4AF37 30%, #FFF3B8 50%, #C59B27 70%, #7C580B 100%);
+            background-size: 200% auto;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            animation: shimmerGold 5s linear infinite;
+        }
+
+        @keyframes shimmerGold {
+            0% { background-position: 0% center; }
+            100% { background-position: 200% center; }
+        }
+
+        /* Ornate Double Border Card */
+        .royal-card {
+            position: relative;
+            background: linear-gradient(180deg, rgba(255,255,255,0.95) 0%, rgba(252,248,242,0.98) 100%);
+            border: 1.5px solid rgba(212, 175, 55, 0.55);
+            box-shadow: 0 8px 30px rgba(110, 20, 35, 0.08), inset 0 0 0 4px rgba(252, 248, 242, 0.9), inset 0 0 0 5px rgba(212, 175, 55, 0.3);
+            overflow: hidden;
+        }
+
+        /* Subtle Royal Light Sweep on Cards */
+        .royal-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -120%;
+            width: 60%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(243, 229, 171, 0.25), transparent);
+            transform: skewX(-20deg);
+            animation: cardSweep 7s infinite ease-in-out;
+            pointer-events: none;
+        }
+
+        @keyframes cardSweep {
+            0%, 65% { left: -120%; }
+            100% { left: 160%; }
+        }
+
+        /* 3D Royal Palace Gate & Silk Ribbon Opening Choreography */
+        #splashScreen {
+            perspective: 1400px;
+            background: radial-gradient(circle at center, rgba(252, 248, 242, 0.15) 0%, rgba(31, 18, 21, 0.95) 100%);
+            transition: opacity 0.85s ease 1.15s, visibility 0.85s ease 1.15s;
+            cursor: pointer;
+        }
+        #splashScreen.splash-opened {
+            opacity: 0;
+            visibility: hidden;
+            pointer-events: none;
+        }
+
+        /* Golden Shimmer Touch Ripple Burst */
+        @keyframes touchBurstAnim {
+            0% {
+                transform: translate(-50%, -50%) scale(0.15);
+                opacity: 0.95;
+            }
+            60% {
+                opacity: 0.7;
+            }
+            100% {
+                transform: translate(-50%, -50%) scale(3.4);
+                opacity: 0;
+            }
+        }
+        .touch-shimmer-burst {
+            position: fixed;
+            width: 120px;
+            height: 120px;
+            border-radius: 9999px;
+            pointer-events: none;
+            z-index: 60;
+            background: radial-gradient(circle, rgba(255, 245, 195, 0.95) 0%, rgba(212, 175, 55, 0.55) 42%, rgba(212, 175, 55, 0) 75%);
+            box-shadow: 0 0 35px rgba(243, 229, 171, 0.85);
+            animation: touchBurstAnim 0.95s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+
+        /* Subtle Breathing Gesture Aura on Entrance */
+        @keyframes gesturePulse {
+            0%, 100% { transform: scale(0.92); opacity: 0.45; }
+            50% { transform: scale(1.15); opacity: 0.95; }
+        }
+        .animate-gesture-aura {
+            animation: gesturePulse 2.2s ease-in-out infinite;
+        }
+
+        .gate-leaf-left {
+            transform-origin: left center;
+            transition: transform 1.45s cubic-bezier(0.65, 0, 0.25, 1) 0.35s, box-shadow 1.45s ease 0.35s;
+            backface-visibility: hidden;
+        }
+        .gate-leaf-right {
+            transform-origin: right center;
+            transition: transform 1.45s cubic-bezier(0.65, 0, 0.25, 1) 0.35s, box-shadow 1.45s ease 0.35s;
+            backface-visibility: hidden;
+        }
+        .splash-opened .gate-leaf-left {
+            transform: rotateY(-108deg);
+            box-shadow: 25px 0 50px rgba(0, 0, 0, 0.75);
+        }
+        .splash-opened .gate-leaf-right {
+            transform: rotateY(108deg);
+            box-shadow: -25px 0 50px rgba(0, 0, 0, 0.75);
+        }
+
+        /* Ceremonial Silk Ribbon & Bow Untying Animation */
+        .ribbon-band-left {
+            transform-origin: left center;
+            transition: transform 0.85s cubic-bezier(0.55, 0.055, 0.675, 0.19), opacity 0.65s ease 0.2s;
+        }
+        .ribbon-band-right {
+            transform-origin: right center;
+            transition: transform 0.85s cubic-bezier(0.55, 0.055, 0.675, 0.19), opacity 0.65s ease 0.2s;
+        }
+        .splash-opened .ribbon-band-left {
+            transform: scaleX(0) translateX(-40px);
+            opacity: 0;
+        }
+        .splash-opened .ribbon-band-right {
+            transform: scaleX(0) translateX(40px);
+            opacity: 0;
+        }
+
+        .ribbon-bow-left {
+            transition: transform 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55), opacity 0.65s ease 0.15s;
+        }
+        .ribbon-bow-right {
+            transition: transform 0.8s cubic-bezier(0.68, -0.55, 0.265, 1.55), opacity 0.65s ease 0.15s;
+        }
+        .splash-opened .ribbon-bow-left {
+            transform: translate(-95px, 45px) rotate(-35deg) scale(0.6);
+            opacity: 0;
+        }
+        .splash-opened .ribbon-bow-right {
+            transform: translate(95px, 45px) rotate(35deg) scale(0.6);
+            opacity: 0;
+        }
+
+        .wax-seal-wrapper {
+            transition: transform 0.75s cubic-bezier(0.34, 1.56, 0.64, 1), opacity 0.6s ease 0.1s;
+        }
+        .splash-opened .wax-seal-wrapper {
+            transform: scale(1.28) translateY(-18px);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        /* Pulse Glow on Wax Seal */
+        @keyframes sealPulse {
+            0%, 100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(212, 175, 55, 0.65), 0 12px 30px rgba(74, 11, 22, 0.55); }
+            50% { transform: scale(1.04); box-shadow: 0 0 0 14px rgba(212, 175, 55, 0), 0 16px 35px rgba(74, 11, 22, 0.65); }
+        }
+        .wax-seal-btn {
+            animation: sealPulse 2.8s infinite ease-in-out;
+        }
+
+        /* Gentle Floating & Mandala Slow Rotation */
+        @keyframes gentleFloat {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-6px); }
+        }
+        .animate-float {
+            animation: gentleFloat 4.5s ease-in-out infinite;
+        }
+
+        @keyframes slowSpin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+        .animate-mandala {
+            transform-origin: center;
+            animation: slowSpin 38s linear infinite;
+        }
+
+        /* Auspicious Shubh & Laabh Blessing Animations */
+        @keyframes shubhLaabhGlow {
+            0%, 100% {
+                transform: scale(1) translateY(0px);
+                filter: drop-shadow(0 0 5px rgba(212, 175, 55, 0.35));
+            }
+            50% {
+                transform: scale(1.06) translateY(-2px);
+                filter: drop-shadow(0 0 14px rgba(212, 175, 55, 0.8));
+            }
+        }
+        .shubh-laabh-badge {
+            animation: shubhLaabhGlow 3.6s ease-in-out infinite;
+        }
+
+        @keyframes diyaHaloPulse {
+            0%, 100% { transform: scale(0.92); opacity: 0.38; }
+            50% { transform: scale(1.18); opacity: 0.78; }
+        }
+        .diya-aura {
+            animation: diyaHaloPulse 3.2s ease-in-out infinite;
+        }
+
+        @keyframes risingSpark {
+            0% { transform: translateY(8px) scale(0.5); opacity: 0; }
+            40% { opacity: 0.95; }
+            100% { transform: translateY(-22px) scale(1.1); opacity: 0; }
+        }
+        .blessing-spark-1 { animation: risingSpark 2.8s ease-out infinite; }
+        .blessing-spark-2 { animation: risingSpark 3.4s ease-out 1.1s infinite; }
+        .blessing-spark-3 { animation: risingSpark 3.1s ease-out 2.0s infinite; }
+
+        /* Rich Scroll-Triggered Animations */
+        .reveal-section {
+            opacity: 0;
+            transform: translateY(30px) scale(0.965);
+            transition: opacity 0.9s cubic-bezier(0.22, 1, 0.36, 1), transform 0.9s cubic-bezier(0.22, 1, 0.36, 1);
+            will-change: transform, opacity;
+        }
+        .reveal-section.visible {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+
+        .reveal-stagger {
+            opacity: 0;
+            transform: translateY(18px);
+            transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1), transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-section.visible .reveal-stagger {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .reveal-section.visible .reveal-stagger:nth-child(1) { transition-delay: 0.08s; }
+        .reveal-section.visible .reveal-stagger:nth-child(2) { transition-delay: 0.18s; }
+        .reveal-section.visible .reveal-stagger:nth-child(3) { transition-delay: 0.28s; }
+        .reveal-section.visible .reveal-stagger:nth-child(4) { transition-delay: 0.38s; }
+
+        /* Directional Slide Reveals for Left (Groom) & Right (Bride) Cards */
+        .reveal-slide-left {
+            opacity: 0;
+            transform: translateX(-28px) scale(0.96);
+            transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-slide-right {
+            opacity: 0;
+            transform: translateX(28px) scale(0.96);
+            transition: opacity 0.85s cubic-bezier(0.22, 1, 0.36, 1), transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+        }
+        .reveal-section.visible .reveal-slide-left,
+        .reveal-section.visible .reveal-slide-right {
+            opacity: 1;
+            transform: translateX(0) scale(1);
+        }
+
+        /* Sequential Countdown Pop-In */
+        .cd-box-reveal {
+            opacity: 0;
+            transform: translateY(16px) scale(0.88);
+            transition: opacity 0.65s cubic-bezier(0.34, 1.56, 0.64, 1), transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+        .reveal-section.visible .cd-box-reveal {
+            opacity: 1;
+            transform: translateY(0) scale(1);
+        }
+        .reveal-section.visible .cd-box-reveal:nth-child(1) { transition-delay: 0.08s; }
+        .reveal-section.visible .cd-box-reveal:nth-child(2) { transition-delay: 0.16s; }
+        .reveal-section.visible .cd-box-reveal:nth-child(3) { transition-delay: 0.24s; }
+        .reveal-section.visible .cd-box-reveal:nth-child(4) { transition-delay: 0.32s; }
+
+        /* Scroll-Triggered Golden Divider Expansion & Shimmer Sweep */
+        .scroll-divider-line {
+            transform: scaleX(0.2);
+            opacity: 0.35;
+            transition: transform 0.95s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.95s ease;
+        }
+        .reveal-section.visible .scroll-divider-line {
+            transform: scaleX(1);
+            opacity: 1;
+        }
+
+        @keyframes activeBorderGlow {
+            0% { box-shadow: 0 8px 30px rgba(110, 20, 35, 0.08), 0 0 0 0 rgba(212, 175, 55, 0); }
+            50% { box-shadow: 0 12px 38px rgba(110, 20, 35, 0.18), 0 0 22px 2px rgba(212, 175, 55, 0.45); }
+            100% { box-shadow: 0 8px 30px rgba(110, 20, 35, 0.08), inset 0 0 0 4px rgba(252, 248, 242, 0.9), inset 0 0 0 5px rgba(212, 175, 55, 0.35); }
+        }
+        .reveal-section.visible .royal-card-highlight {
+            animation: activeBorderGlow 1.6s ease-out forwards;
+        }
+
+        /* Top Golden Scroll Progress Bar */
+        #scrollProgressBar {
+            background: linear-gradient(90deg, #997A15 0%, #D4AF37 45%, #FFF3B8 75%, #D4AF37 100%);
+            box-shadow: 0 0 10px rgba(212, 175, 55, 0.75);
+            transition: width 0.08s linear;
+        }
+
+        /* Bilingual Visibility Toggle */
+        body.lang-hi .en-only { display: none !important; }
+        body.lang-en .hi-only { display: none !important; }
+
+        /* Custom Scrollbar */
+        ::-webkit-scrollbar {
+            width: 5px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #FCF8F2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #D4AF37;
+            border-radius: 9999px;
+        }
+    </style>
+</head>
+<body class="lang-hi antialiased selection:bg-maroon selection:text-ivory">
+
+    <!-- ===================================================================== -->
+    <!-- 1. 3D ROYAL PALACE GATE & CEREMONIAL SILK RIBBON OPENING SPLASH       -->
+    <!-- ===================================================================== -->
+    <div id="splashScreen" class="fixed inset-0 z-50 flex items-center justify-center overflow-hidden">
+        
+        <!-- LEFT ROYAL PALACE GATE LEAF -->
+        <div class="gate-leaf-left absolute inset-y-0 left-0 w-1/2 bg-gradient-to-br from-maroonDark via-maroon to-[#4B0A16] border-r-2 border-champagne flex flex-col justify-between p-3 sm:p-5 overflow-hidden">
+            <svg class="absolute inset-0 w-full h-full opacity-35 pointer-events-none" preserveAspectRatio="none" viewBox="0 0 200 600">
+                <rect x="10" y="12" width="180" height="576" rx="14" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+                <rect x="18" y="20" width="164" height="560" rx="10" fill="none" stroke="#F3E5AB" stroke-width="1" stroke-dasharray="6 4"/>
+                <path d="M26,220 L26,95 C26,55 65,36 100,36 C135,36 174,55 174,95 L174,220 Z" fill="none" stroke="#D4AF37" stroke-width="2"/>
+                <circle cx="100" cy="128" r="36" fill="none" stroke="#F3E5AB" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <path d="M26,380 L174,380 L174,555 L26,555 Z" fill="none" stroke="#D4AF37" stroke-width="2"/>
+                <circle cx="100" cy="468" r="36" fill="none" stroke="#F3E5AB" stroke-width="1.2" stroke-dasharray="3 3"/>
+            </svg>
+
+            <div class="relative z-10 flex flex-col justify-between h-full py-12">
+                <div class="w-4 h-10 rounded-r-md bg-gradient-to-b from-champagneLight via-champagne to-champagneDark shadow-md"></div>
+                <div class="w-4 h-10 rounded-r-md bg-gradient-to-b from-champagneLight via-champagne to-champagneDark shadow-md"></div>
+                <div class="w-4 h-10 rounded-r-md bg-gradient-to-b from-champagneLight via-champagne to-champagneDark shadow-md"></div>
+            </div>
+
+            <div class="absolute right-3 top-1/2 -translate-y-1/2 w-5 h-16 rounded-full border-2 border-champagneLight bg-champagneDark/60 shadow-lg flex items-center justify-center">
+                <div class="w-2 h-10 rounded-full bg-champagneLight/80"></div>
+            </div>
+        </div>
+
+        <!-- RIGHT ROYAL PALACE GATE LEAF -->
+        <div class="gate-leaf-right absolute inset-y-0 right-0 w-1/2 bg-gradient-to-bl from-maroonDark via-maroon to-[#4B0A16] border-l-2 border-champagne flex flex-col justify-between items-end p-3 sm:p-5 overflow-hidden">
+            <svg class="absolute inset-0 w-full h-full opacity-35 pointer-events-none" preserveAspectRatio="none" viewBox="0 0 200 600">
+                <rect x="10" y="12" width="180" height="576" rx="14" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+                <rect x="18" y="20" width="164" height="560" rx="10" fill="none" stroke="#F3E5AB" stroke-width="1" stroke-dasharray="6 4"/>
+                <path d="M26,220 L26,95 C26,55 65,36 100,36 C135,36 174,55 174,95 L174,220 Z" fill="none" stroke="#D4AF37" stroke-width="2"/>
+                <circle cx="100" cy="128" r="36" fill="none" stroke="#F3E5AB" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <path d="M26,380 L174,380 L174,555 L26,555 Z" fill="none" stroke="#D4AF37" stroke-width="2"/>
+                <circle cx="100" cy="468" r="36" fill="none" stroke="#F3E5AB" stroke-width="1.2" stroke-dasharray="3 3"/>
+            </svg>
+
+            <div class="relative z-10 flex flex-col justify-between h-full py-12">
+                <div class="w-4 h-10 rounded-l-md bg-gradient-to-b from-champagneLight via-champagne to-champagneDark shadow-md"></div>
+                <div class="w-4 h-10 rounded-l-md bg-gradient-to-b from-champagneLight via-champagne to-champagneDark shadow-md"></div>
+                <div class="w-4 h-10 rounded-l-md bg-gradient-to-b from-champagneLight via-champagne to-champagneDark shadow-md"></div>
+            </div>
+
+            <div class="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-16 rounded-full border-2 border-champagneLight bg-champagneDark/60 shadow-lg flex items-center justify-center">
+                <div class="w-2 h-10 rounded-full bg-champagneLight/80"></div>
+            </div>
+        </div>
+
+        <!-- HORIZONTAL CEREMONIAL SILK RIBBONS SPANNING ACROSS THE GATES -->
+        <div class="ribbon-band-left absolute left-0 top-1/2 -translate-y-1/2 w-1/2 h-11 bg-gradient-to-b from-[#9E1B32] via-[#7A1124] to-[#4A0814] border-y-2 border-champagne shadow-[0_8px_20px_rgba(0,0,0,0.6)] z-10 pointer-events-none flex items-center">
+            <div class="w-full h-[2px] bg-champagneLight/50"></div>
+        </div>
+        <div class="ribbon-band-right absolute right-0 top-1/2 -translate-y-1/2 w-1/2 h-11 bg-gradient-to-b from-[#9E1B32] via-[#7A1124] to-[#4A0814] border-y-2 border-champagne shadow-[0_8px_20px_rgba(0,0,0,0.6)] z-10 pointer-events-none flex items-center">
+            <div class="w-full h-[2px] bg-champagneLight/50"></div>
+        </div>
+
+        <!-- CENTER SILK RIBBON BOW + GOLDEN WAX SEAL + BILINGUAL MONOGRAM -->
+        <div class="wax-seal-wrapper relative z-20 flex flex-col items-center text-center px-6 max-w-sm">
+            <!-- Top Sacred Mantra -->
+            <p class="font-rozha text-champagneLight text-base tracking-[0.14em] mb-1 drop-shadow">
+                ॥ श्री गणेशाय नमः ॥
+            </p>
+            <p class="font-devanagari font-medium text-champagneLight text-sm sm:text-base mb-5 drop-shadow">
+                अधाना परिवार &bull; ADHANA FAMILY
+            </p>
+
+            <!-- Silk Ribbon Bow Loops Behind Seal -->
+            <div class="relative flex items-center justify-center">
+                <!-- Left Silk Bow Loop & Tail -->
+                <svg class="ribbon-bow-left absolute -left-20 w-28 h-28 pointer-events-none drop-shadow-xl" viewBox="0 0 120 120">
+                    <path d="M110,60 C75,20 20,22 18,52 C16,76 68,74 110,60 Z" fill="#8E162B" stroke="#D4AF37" stroke-width="2"/>
+                    <path d="M105,64 L40,112 L56,115 L110,68 Z" fill="#6E1423" stroke="#D4AF37" stroke-width="1.5"/>
+                </svg>
+
+                <!-- Right Silk Bow Loop & Tail -->
+                <svg class="ribbon-bow-right absolute -right-20 w-28 h-28 pointer-events-none drop-shadow-xl" viewBox="0 0 120 120">
+                    <path d="M10,60 C45,20 100,22 102,52 C104,76 52,74 10,60 Z" fill="#8E162B" stroke="#D4AF37" stroke-width="2"/>
+                    <path d="M15,64 L80,112 L64,115 L10,68 Z" fill="#6E1423" stroke="#D4AF37" stroke-width="1.5"/>
+                </svg>
+
+                <!-- Golden Wax Seal Crest (Touch Anywhere on Screen) -->
+                <div id="waxSealCrest" class="wax-seal-btn relative z-10 w-40 h-40 rounded-full flex items-center justify-center select-none">
+                    <svg viewBox="0 0 200 200" class="w-full h-full drop-shadow-2xl">
+                        <defs>
+                            <radialGradient id="goldWaxGrad" cx="35%" cy="30%" r="70%">
+                                <stop offset="0%" stop-color="#FFF2B2"/>
+                                <stop offset="35%" stop-color="#E5C158"/>
+                                <stop offset="75%" stop-color="#B8860B"/>
+                                <stop offset="100%" stop-color="#7A5600"/>
+                            </radialGradient>
+                            <radialGradient id="maroonCenterGrad" cx="40%" cy="35%" r="65%">
+                                <stop offset="0%" stop-color="#8B182B"/>
+                                <stop offset="100%" stop-color="#4A0914"/>
+                            </radialGradient>
+                        </defs>
+                        <!-- Wax Seal Outer Irregular Circle -->
+                        <path d="M100,6 C112,6 121,12 132,15 C144,18 156,17 165,25 C174,33 176,45 182,56 C188,67 195,76 195,89 C195,102 189,112 186,124 C183,136 184,149 176,158 C168,167 155,169 144,175 C133,181 124,190 111,191 C98,192 88,185 76,182 C64,179 51,180 42,172 C33,164 31,151 25,140 C19,129 10,120 9,107 C8,94 15,84 18,72 C21,60 20,47 28,38 C36,29 49,27 60,21 C71,15 80,6 100,6 Z" fill="url(#goldWaxGrad)" stroke="#FFF5C3" stroke-width="1.5"/>
+                        <!-- Inner Rim -->
+                        <circle cx="100" cy="100" r="72" fill="url(#maroonCenterGrad)" stroke="#F3E5AB" stroke-width="2" stroke-dasharray="4 3"/>
+                        <circle cx="100" cy="100" r="64" fill="none" stroke="#D4AF37" stroke-width="1"/>
+                    </svg>
+
+                    <!-- Monogram Inside Seal -->
+                    <div class="absolute inset-0 flex flex-col items-center justify-center text-champagneLight">
+                        <span class="font-rozha text-2xl sm:text-3xl tracking-wide gold-foil-text leading-none">र &amp; दि</span>
+                        <span class="font-cinzel text-xs tracking-widest text-champagneLight/90 mt-1">R &amp; D</span>
+                        <span class="font-devanagari font-semibold text-[10px] tracking-[0.14em] text-champagneLight/95 mt-1">14 . 12 . 2026</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Subtle Tap-Anywhere Gesture Ring Pulse (No Text Button) -->
+            <div class="mt-8 flex items-center justify-center pointer-events-none">
+                <div class="relative flex items-center justify-center w-9 h-9">
+                    <span class="animate-gesture-aura absolute inset-0 rounded-full border border-champagneLight/70 bg-champagneLight/15"></span>
+                    <span class="w-2.5 h-2.5 rounded-full bg-champagneLight shadow-gold-glow"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- FLOATING BILINGUAL SWITCHER & AMBIENT MUSIC CONTROLLER                -->
+    <!-- ===================================================================== -->
+    <div class="fixed bottom-4 right-4 z-30 flex items-center gap-2.5">
+        <!-- Bilingual Toggle Pill (हिन्दी / English) -->
+        <button id="langToggleBtn" aria-label="Switch Language / भाषा बदलें" class="h-11 px-3.5 rounded-full bg-ivory text-maroon border-2 border-champagne shadow-royal flex items-center gap-1.5 font-devanagari text-xs font-bold active:scale-95 transition-transform">
+            <span id="langPillHi" class="px-2 py-0.5 rounded-full bg-maroon text-champagneLight transition-colors">हिन्दी</span>
+            <span id="langPillEn" class="px-2 py-0.5 rounded-full text-maroon transition-colors">ENG</span>
+        </button>
+
+        <!-- Music Toggle Button -->
+        <button id="musicToggleBtn" aria-label="मंगल संगीत चालू या बंद करें" class="w-11 h-11 rounded-full bg-maroon text-champagneLight border-2 border-champagne shadow-royal flex items-center justify-center active:scale-90 transition-transform">
+            <div id="musicBars" class="flex items-end gap-[2.5px] h-4">
+                <span class="w-[2.5px] bg-champagneLight rounded-full h-2 transition-all duration-300"></span>
+                <span class="w-[2.5px] bg-champagneLight rounded-full h-4 transition-all duration-300"></span>
+                <span class="w-[2.5px] bg-champagneLight rounded-full h-3 transition-all duration-300"></span>
+                <span class="w-[2.5px] bg-champagneLight rounded-full h-1.5 transition-all duration-300"></span>
+            </div>
+        </button>
+    </div>
+
+    <!-- ===================================================================== -->
+    <!-- MAIN MOBILE-FIRST ROYAL BILINGUAL INVITATION CONTAINER (MAX 480PX)    -->
+    <!-- ===================================================================== -->
+    <main class="relative mx-auto w-full max-w-[480px] min-h-screen royal-paper-bg shadow-[0_0_60px_rgba(0,0,0,0.65)] border-x border-champagne/40 overflow-hidden pb-20">
+
+        <!-- Top Golden Scroll Progress Ribbon & Lotus Indicator -->
+        <div class="sticky top-0 left-0 right-0 z-30 h-[4px] bg-maroon/15 backdrop-blur-[1px] pointer-events-none">
+            <div id="scrollProgressBar" class="h-full w-0 relative">
+                <span class="absolute -right-1.5 -top-1 text-[10px] text-maroon drop-shadow">❖</span>
+            </div>
+        </div>
+
+        <!-- 4 Scroll-Driven Corner Floral/Mandala Filigree Ornaments -->
+        <div id="cornerMandalaTL" class="fixed top-2 left-2 sm:left-[calc(50%-232px)] z-20 w-10 h-10 pointer-events-none opacity-45 transition-opacity duration-300">
+            <svg viewBox="0 0 64 64" class="w-full h-full text-champagneDark">
+                <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <circle cx="32" cy="32" r="16" fill="none" stroke="#6E1423" stroke-width="1"/>
+                <path d="M32,6 L35,24 L53,21 L38,32 L53,43 L35,40 L32,58 L29,40 L11,43 L26,32 L11,21 L29,24 Z" fill="rgba(212,175,55,0.22)" stroke="currentColor" stroke-width="0.9"/>
+            </svg>
+        </div>
+        <div id="cornerMandalaTR" class="fixed top-2 right-2 sm:right-[calc(50%-232px)] z-20 w-10 h-10 pointer-events-none opacity-45 transition-opacity duration-300">
+            <svg viewBox="0 0 64 64" class="w-full h-full text-champagneDark">
+                <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <circle cx="32" cy="32" r="16" fill="none" stroke="#6E1423" stroke-width="1"/>
+                <path d="M32,6 L35,24 L53,21 L38,32 L53,43 L35,40 L32,58 L29,40 L11,43 L26,32 L11,21 L29,24 Z" fill="rgba(212,175,55,0.22)" stroke="currentColor" stroke-width="0.9"/>
+            </svg>
+        </div>
+        <div id="cornerMandalaBL" class="fixed bottom-16 left-2 sm:left-[calc(50%-232px)] z-20 w-10 h-10 pointer-events-none opacity-45 transition-opacity duration-300">
+            <svg viewBox="0 0 64 64" class="w-full h-full text-champagneDark">
+                <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <circle cx="32" cy="32" r="16" fill="none" stroke="#6E1423" stroke-width="1"/>
+                <path d="M32,6 L35,24 L53,21 L38,32 L53,43 L35,40 L32,58 L29,40 L11,43 L26,32 L11,21 L29,24 Z" fill="rgba(212,175,55,0.22)" stroke="currentColor" stroke-width="0.9"/>
+            </svg>
+        </div>
+        <div id="cornerMandalaBR" class="fixed bottom-16 right-2 sm:right-[calc(50%-232px)] z-20 w-10 h-10 pointer-events-none opacity-45 transition-opacity duration-300">
+            <svg viewBox="0 0 64 64" class="w-full h-full text-champagneDark">
+                <circle cx="32" cy="32" r="26" fill="none" stroke="currentColor" stroke-width="1.2" stroke-dasharray="3 3"/>
+                <circle cx="32" cy="32" r="16" fill="none" stroke="#6E1423" stroke-width="1"/>
+                <path d="M32,6 L35,24 L53,21 L38,32 L53,43 L35,40 L32,58 L29,40 L11,43 L26,32 L11,21 L29,24 Z" fill="rgba(212,175,55,0.22)" stroke="currentColor" stroke-width="0.9"/>
+            </svg>
+        </div>
+
+        <!-- Top Ornate Gold Floral Arch & Sacred Deities Header -->
+        <header class="relative pt-4 px-3 text-center">
+            <div class="relative w-full">
+                <svg viewBox="0 0 440 165" class="w-full h-auto overflow-visible">
+                    <defs>
+                        <linearGradient id="archGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                            <stop offset="0%" stop-color="#997A15"/>
+                            <stop offset="30%" stop-color="#D4AF37"/>
+                            <stop offset="50%" stop-color="#F7E7A9"/>
+                            <stop offset="75%" stop-color="#C59B27"/>
+                            <stop offset="100%" stop-color="#8A6910"/>
+                        </linearGradient>
+                        <radialGradient id="medallionBg" cx="50%" cy="40%" r="60%">
+                            <stop offset="0%" stop-color="#FFFDF9"/>
+                            <stop offset="100%" stop-color="#F2E4CE"/>
+                        </radialGradient>
+                    </defs>
+
+                    <!-- Outer Ornate Scalloped Arch -->
+                    <path d="M12,160 L12,65 C12,35 35,18 68,18 C115,18 145,42 175,28 C195,18 208,6 220,4 C232,6 245,18 265,28 C295,42 325,18 372,18 C405,18 428,35 428,65 L428,160" 
+                          fill="none" stroke="url(#archGold)" stroke-width="3"/>
+                    <path d="M20,160 L20,70 C20,44 40,28 70,28 C114,28 145,50 175,36 C195,26 208,15 220,13 C232,15 245,26 265,36 C295,50 326,28 370,28 C400,28 420,44 420,70 L420,160" 
+                          fill="none" stroke="#D8A39D" stroke-width="1.5" stroke-dasharray="4 3"/>
+
+                    <!-- Floral Garlands along Arch -->
+                    <g opacity="0.92">
+                        <circle cx="48" cy="36" r="13" fill="#E8B4AE" stroke="#B5736C" stroke-width="1"/>
+            <!-- Auspicious Hindi ॥ शुभ ॥ (Lord Ganesha) & ॥ लाभ ॥ (Goddess Lakshmi) Flanking Sacred Mantra -->
+            <div class="-mt-12 relative z-10 px-2">
+                <div class="flex items-center justify-between max-w-[385px] mx-auto mb-2 gap-1.5">
+                    <!-- Left: ॥ शुभ ॥ with Sacred Lord Ganesha Symbol -->
+                    <div class="shubh-laabh-badge relative flex flex-col items-center px-3 py-2 rounded-2xl bg-gradient-to-b from-ivory via-white to-champagneLight/50 border border-champagne/80 shadow-sm min-w-[96px]">
+                        <span class="diya-aura absolute inset-0 rounded-2xl bg-champagneLight/45 blur-sm pointer-events-none"></span>
+                        <span class="blessing-spark-1 absolute -top-1 left-2 text-[10px] text-champagneDark pointer-events-none">✦</span>
+                        <span class="blessing-spark-2 absolute -top-2 right-2 text-[9px] text-maroon pointer-events-none">✧</span>
+
+                        <!-- Sacred Lord Ganesha Golden Emblem -->
+                        <div class="relative w-9 h-9 rounded-full bg-gradient-to-b from-champagneLight/60 to-ivory border border-champagne flex items-center justify-center mb-1 shadow-inner">
+                            <svg viewBox="0 0 64 64" class="w-7 h-7" aria-label="श्री गणेश प्रतीक">
+                                <defs>
+                                    <linearGradient id="ganeshGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" stop-color="#8E6914"/>
+                                        <stop offset="50%" stop-color="#D4AF37"/>
+                                        <stop offset="100%" stop-color="#6E1423"/>
+                                    </linearGradient>
+                                </defs>
+                                <!-- Halo -->
+                                <circle cx="32" cy="30" r="24" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+                                <!-- Mukut (Crown) -->
+                                <path d="M25,16 L32,8 L39,16 Z" fill="#D4AF37" stroke="#6E1423" stroke-width="1.2"/>
+                                <circle cx="32" cy="19" r="1.6" fill="#6E1423"/>
+                                <!-- Ears -->
+                                <path d="M21,22 C13,20 11,31 19,34" fill="rgba(212,175,55,0.25)" stroke="#6E1423" stroke-width="1.8" stroke-linecap="round"/>
+                                <path d="M43,22 C51,20 53,31 45,34" fill="rgba(212,175,55,0.25)" stroke="#6E1423" stroke-width="1.8" stroke-linecap="round"/>
+                                <!-- Forehead & Sacred Curved Trunk -->
+                                <path d="M22,22 C22,16 42,16 42,22 C43,27 39,31 35,33 C32,35 30,38 31,42 C32,45 37,45 38,41" fill="none" stroke="url(#ganeshGold)" stroke-width="2.8" stroke-linecap="round"/>
+                                <!-- Eyes -->
+                                <circle cx="27" cy="24" r="1.4" fill="#6E1423"/>
+                                <circle cx="37" cy="24" r="1.4" fill="#6E1423"/>
+                                <!-- Sacred Lotus Base -->
+                                <path d="M18,50 Q32,56 46,50" fill="none" stroke="#6E1423" stroke-width="2" stroke-linecap="round"/>
+                                <path d="M23,48 Q32,52 41,48" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <span class="relative font-rozha text-xl sm:text-[22px] text-maroon leading-none tracking-wide drop-shadow-sm">
+                            ॥ शुभ ॥
+                        </span>
+                        <span class="relative font-devanagari text-[9px] text-champagneDark font-bold mt-0.5">
+                            श्री गणेशाय नमः
+                        </span>
+                    </div>
+
+                    <!-- Center: ॥ श्री गणेशाय नमः ॥ -->
+                    <div class="flex flex-col items-center px-1">
+                        <span class="text-champagneDark text-sm mb-0.5">ॐ</span>
+                        <p class="font-rozha text-sm sm:text-base tracking-[0.06em] text-maroon/95 text-center leading-tight">
+                            ॥ श्री गणेशाय नमः ॥
+                        </p>
+                        <div class="w-16 h-[1px] bg-gradient-to-r from-transparent via-champagne to-transparent mt-1"></div>
+                    </div>
+
+                    <!-- Right: ॥ लाभ ॥ with Sacred Goddess Lakshmi Symbol -->
+                    <div class="shubh-laabh-badge relative flex flex-col items-center px-3 py-2 rounded-2xl bg-gradient-to-b from-ivory via-white to-champagneLight/50 border border-champagne/80 shadow-sm min-w-[96px]" style="animation-delay: 1.8s;">
+                        <span class="diya-aura absolute inset-0 rounded-2xl bg-champagneLight/45 blur-sm pointer-events-none" style="animation-delay: 1.6s;"></span>
+                        <span class="blessing-spark-2 absolute -top-1 left-2 text-[10px] text-maroon pointer-events-none">✧</span>
+                        <span class="blessing-spark-3 absolute -top-2 right-2 text-[9px] text-champagneDark pointer-events-none">✦</span>
+
+                        <!-- Sacred Goddess Lakshmi Seated on Lotus Golden Emblem -->
+                        <div class="relative w-9 h-9 rounded-full bg-gradient-to-b from-champagneLight/60 to-ivory border border-champagne flex items-center justify-center mb-1 shadow-inner">
+                            <svg viewBox="0 0 64 64" class="w-7 h-7" aria-label="माँ लक्ष्मी प्रतीक">
+                                <!-- Radiant Aura -->
+                                <circle cx="32" cy="30" r="24" fill="none" stroke="#D4AF37" stroke-width="1.2" stroke-dasharray="2.5 2"/>
+                                <!-- Crown & Head -->
+                                <polygon points="28,14 32,7 36,14" fill="#D4AF37" stroke="#6E1423" stroke-width="1"/>
+                                <circle cx="32" cy="18" r="4.5" fill="#F3E5AB" stroke="#6E1423" stroke-width="1.5"/>
+                                <!-- Upper Blessing Hands Holding Sacred Lotuses -->
+                                <path d="M26,27 L16,21 M38,27 L48,21" stroke="#6E1423" stroke-width="1.8" stroke-linecap="round"/>
+                                <circle cx="15" cy="19" r="3" fill="#E8B4AE" stroke="#6E1423" stroke-width="1"/>
+                                <circle cx="49" cy="19" r="3" fill="#E8B4AE" stroke="#6E1423" stroke-width="1"/>
+                                <!-- Royal Saree Torso & Abhaya/Varada Hands -->
+                                <path d="M25,25 L39,25 L43,41 L21,41 Z" fill="#8B182B" stroke="#D4AF37" stroke-width="1.3"/>
+                                <path d="M25,28 L19,35 M39,28 L45,35" stroke="#6E1423" stroke-width="1.6" stroke-linecap="round"/>
+                                <!-- Blooming Sacred Pink-Gold Lotus Pedestal -->
+                                <path d="M14,47 Q23,41 32,47 Q41,41 50,47 Q41,53 32,51 Q23,53 14,47 Z" fill="#D8A39D" stroke="#6E1423" stroke-width="1.2"/>
+                                <path d="M20,51 Q32,56 44,51" fill="none" stroke="#D4AF37" stroke-width="1.8" stroke-linecap="round"/>
+                            </svg>
+                        </div>
+
+                        <span class="relative font-rozha text-xl sm:text-[22px] text-maroon leading-none tracking-wide drop-shadow-sm">
+                            ॥ लाभ ॥
+                        </span>
+                        <span class="relative font-devanagari text-[9px] text-champagneDark font-bold mt-0.5">
+                            श्री महालक्ष्म्यै नमः
+                        </span>
+                    </div>
+                </div>
+
+                <!-- Adhana Family Invitation Heading -->
+                <h2 class="hi-only font-rozha text-2xl sm:text-[26px] tracking-wide text-maroon mt-2">
+                    अधाना परिवार
+                </h2>
+                <h2 class="en-only font-cinzel text-xl sm:text-2xl tracking-wider text-maroon mt-2">
+                    ADHANA FAMILY
+                </h2>
+
+                <p class="hi-only font-devanagari font-semibold text-base sm:text-lg text-charcoal/90 mt-0.5">
+                    की ओर से सस्नेह निमंत्रण
+                </p>
+                <p class="en-only font-cormorant italic font-semibold text-base sm:text-lg text-charcoal/90 mt-0.5">
+                    Cordially Invites You to the Auspicious
+                </p>
+
+                <!-- Main Event Title -->
+                <div class="my-3 py-2.5 border-y border-champagne/40 bg-gradient-to-r from-transparent via-champagneLight/25 to-transparent">
+                    <h1 class="hi-only font-rozha text-3xl sm:text-[32px] leading-tight tracking-wide text-maroon drop-shadow-sm">
+                        शुभ सगाई समारोह
+                    </h1>
+                    <h1 class="en-only font-cinzel text-2xl sm:text-[26px] leading-tight tracking-wider text-maroon drop-shadow-sm">
+                        ENGAGEMENT CEREMONY
+                    </h1>
+
+                    <div class="flex items-center justify-center gap-3 mt-1.5">
+                        <span class="scroll-divider-line h-[1px] w-12 bg-gradient-to-r from-transparent to-champagneDark"></span>
+                        <span class="hi-only font-devanagari font-semibold text-sm text-maroonDark">पावन मांगलिक अवसर</span>
+                        <span class="en-only font-cormorant italic font-bold text-sm text-maroonDark">of</span>
+                        <span class="scroll-divider-line h-[1px] w-12 bg-gradient-to-l from-transparent to-champagneDark"></span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- ===================================================================== -->
+        <!-- 2. COUPLE NAMES & FAMILY LINEAGE (SINGLE-LINE FULL NAMES & TITLES)    -->
+        <!-- ===================================================================== -->
+        <section class="px-4 py-2 text-center reveal-section">
+            <!-- Groom Card -->
+            <div class="royal-card royal-card-highlight rounded-3xl px-3.5 py-5 mb-3 reveal-slide-left">
+                <span class="hi-only inline-block px-3.5 py-0.5 rounded-full bg-maroon/10 border border-champagne/50 font-devanagari text-xs font-bold tracking-wider text-maroon mb-1.5">
+                    वर (आयुष्मान)
+                </span>
+                <span class="en-only inline-block px-3.5 py-0.5 rounded-full bg-maroon/10 border border-champagne/50 font-cormorant text-xs font-bold uppercase tracking-widest text-maroon mb-1.5">
+                    The Groom
+                </span>
+
+                <h2 class="hi-only font-rozha text-3xl sm:text-4xl tracking-wide gold-foil-text py-1">
+                    चि. रणजीत
+                </h2>
+                <h2 class="en-only font-cinzel text-3xl sm:text-4xl tracking-wider gold-foil-text py-1">
+                    RANJEET
+                </h2>
+
+                <!-- Hindi Lineage: Full Name + Surname strictly on single line -->
+                <div class="hi-only mt-2.5 space-y-1.5 font-devanagari text-charcoal">
+                    <p class="flex items-center justify-center gap-1">
+                        <span class="font-bold text-maroonDark text-xs sm:text-sm shrink-0">पौत्र:</span>
+                        <span class="nowrap-name font-semibold text-charcoal">स्व. श्री उदयभान सिंह गुर्जर</span>
+                    </p>
+                    <p class="flex items-center justify-center gap-1">
+                        <span class="font-bold text-maroonDark text-xs sm:text-sm shrink-0">सुपुत्र:</span>
+                        <span class="nowrap-name font-semibold text-charcoal">स्व. श्री बलवीर सिंह गुर्जर</span>
+                    </p>
+                </div>
+
+                <!-- English Lineage: Full Name + Surname strictly on single line -->
+                <div class="en-only mt-2.5 space-y-1.5 font-cormorant text-charcoal">
+                    <p class="flex items-center justify-center gap-1">
+                        <span class="font-bold text-maroonDark text-xs sm:text-sm shrink-0">Grand S/o</span>
+                        <span class="nowrap-name font-bold text-charcoal">Late Shri Udaybhan Singh Gurjar</span>
+                    </p>
+                    <p class="flex items-center justify-center gap-1">
+                        <span class="font-bold text-maroonDark text-xs sm:text-sm shrink-0">S/o</span>
+                        <span class="nowrap-name font-bold text-charcoal">Late Shri Balveer Singh Gurjar</span>
+                    </p>
+                </div>
+            </div>
+
+            <!-- Ornamental "संग / WITH" Divider -->
+            <div class="flex items-center justify-center gap-3 my-2.5 reveal-stagger">
+                <svg class="w-14 h-4 text-champagneDark" viewBox="0 0 60 16" fill="none">
+                    <path d="M2,8 Q18,2 30,8 T58,8" stroke="currentColor" stroke-width="1.3"/>
+                    <circle cx="30" cy="8" r="2.2" fill="#6E1423"/>
+                </svg>
+                <span class="hi-only font-rozha text-base tracking-widest text-maroon px-4 py-1 rounded-full bg-champagneLight/45 border border-champagne/60">
+                    संग
+                </span>
+                <span class="en-only font-cinzel text-xs font-bold tracking-[0.2em] text-maroon px-4 py-1 rounded-full bg-champagneLight/45 border border-champagne/60">
+                    WITH
+                </span>
+                <svg class="w-14 h-4 text-champagneDark" viewBox="0 0 60 16" fill="none">
+                    <path d="M2,8 Q18,14 30,8 T58,8" stroke="currentColor" stroke-width="1.3"/>
+                    <circle cx="30" cy="8" r="2.2" fill="#6E1423"/>
+                </svg>
+            </div>
+
+            <!-- Bride Card -->
+            <div class="royal-card royal-card-highlight rounded-3xl px-3.5 py-5 mt-3 reveal-slide-right">
+                <span class="hi-only inline-block px-3.5 py-0.5 rounded-full bg-dustyRose/25 border border-champagne/50 font-devanagari text-xs font-bold tracking-wider text-maroon mb-1.5">
+                    वधू (आयुष्मती)
+                </span>
+                <span class="en-only inline-block px-3.5 py-0.5 rounded-full bg-dustyRose/25 border border-champagne/50 font-cormorant text-xs font-bold uppercase tracking-widest text-maroon mb-1.5">
+                    The Bride
+                </span>
+
+                <h2 class="hi-only font-rozha text-3xl sm:text-4xl tracking-wide gold-foil-text py-1">
+                    सौ. कां. दिव्या
+                </h2>
+                <h2 class="en-only font-cinzel text-3xl sm:text-4xl tracking-wider gold-foil-text py-1">
+                    DIVYA
+                </h2>
+
+                <!-- Hindi Lineage & Work Title strictly on single lines -->
+                <div class="hi-only mt-2.5 space-y-1.5 font-devanagari text-charcoal">
+                    <p class="flex items-center justify-center gap-1">
+                        <span class="font-bold text-maroonDark text-xs sm:text-sm shrink-0">पौत्री:</span>
+                        <span class="nowrap-name font-semibold text-charcoal">स्व. श्री रतिराम सिंह कंसाना</span>
+                    </p>
+                    <p class="flex items-center justify-center gap-1">
+                        <span class="font-bold text-maroonDark text-xs sm:text-sm shrink-0">सुपुत्री:</span>
+                        <span class="nowrap-name font-semibold text-charcoal">श्री गिर्राज कंसाना</span>
+                    </p>
+                    <p class="pt-0.5 flex justify-center">
+                        <span class="nowrap-designation-banner font-bold text-maroon/95">
+                            (भाजपा पार्षद एवं उपसभापति, नगर निगम ग्वालियर)
+                        </span>
+                    </p>
+                </div>
+
+                <!-- English Lineage & Work Title strictly on single lines -->
+                <div class="en-only mt-2.5 space-y-1.5 font-cormorant text-charcoal">
+                    <p class="flex items-center justify-center gap-1">
+                        <span class="font-bold text-maroonDark text-xs sm:text-sm shrink-0">Grand D/o</span>
+                        <span class="nowrap-name font-bold text-charcoal">Late Shri Ratiram Singh Kansana</span>
+                    </p>
+                    <p class="flex items-center justify-center gap-1">
+                        <span class="font-bold text-maroonDark text-xs sm:text-sm shrink-0">D/o</span>
+                        <span class="nowrap-name font-bold text-charcoal">Shri Girraj Kansana</span>
+                    </p>
+                    <p class="pt-0.5 flex justify-center">
+                        <span class="nowrap-designation-banner font-bold text-maroon/95">
+                            (BJP Parshad &amp; Upsabhapati, Nagar Nigam Gwalior)
+                        </span>
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 3. BESPOKE ROMANTIC RING CEREMONY ILLUSTRATION                        -->
+        <!-- ===================================================================== -->
+        <section class="px-4 py-3 reveal-section">
+            <div class="royal-card rounded-3xl p-4 text-center overflow-hidden">
+                <div id="illustrationContainer" class="relative mx-auto max-w-[330px] animate-float">
+                    <svg viewBox="0 0 360 250" class="w-full h-auto drop-shadow-md">
+                        <defs>
+                            <radialGradient id="haloGlow" cx="50%" cy="50%" r="50%">
+                                <stop offset="0%" stop-color="#F3E5AB" stop-opacity="0.85"/>
+                                <stop offset="65%" stop-color="#D8A39D" stop-opacity="0.25"/>
+                                <stop offset="100%" stop-color="#FCF8F2" stop-opacity="0"/>
+                            </radialGradient>
+                            <linearGradient id="groomSherwani" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#8B182B"/>
+                                <stop offset="60%" stop-color="#5E0E1C"/>
+                                <stop offset="100%" stop-color="#3E0710"/>
+                            </linearGradient>
+                            <linearGradient id="brideLehenga" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#9E1B32"/>
+                                <stop offset="55%" stop-color="#6E1423"/>
+                                <stop offset="100%" stop-color="#480A14"/>
+                            </linearGradient>
+                            <linearGradient id="goldEmbroidery" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#B8860B"/>
+                                <stop offset="50%" stop-color="#FFF0A8"/>
+                                <stop offset="100%" stop-color="#B8860B"/>
+                            </linearGradient>
+                        </defs>
+
+                        <!-- Soft Royal Halo & Rotating Mandala Behind Couple -->
+                        <circle cx="180" cy="130" r="112" fill="url(#haloGlow)"/>
+                        <g class="animate-mandala">
+                            <circle cx="180" cy="130" r="96" fill="none" stroke="#D4AF37" stroke-width="0.9" stroke-dasharray="4 5"/>
+                            <circle cx="180" cy="130" r="84" fill="none" stroke="#D8A39D" stroke-width="0.7" stroke-dasharray="2 6"/>
+                        </g>
+
+                        <!-- Decorative Rose Bushes on Left & Right Base -->
+                        <g opacity="0.9">
+                            <circle cx="48" cy="215" r="11" fill="#E8B4AE"/>
+                            <circle cx="64" cy="222" r="9" fill="#F3E5AB"/>
+                            <circle cx="312" cy="215" r="11" fill="#E8B4AE"/>
+                            <circle cx="296" cy="222" r="9" fill="#F3E5AB"/>
+                            <ellipse cx="36" cy="223" rx="8" ry="4" fill="#7A9472"/>
+                            <ellipse cx="324" cy="223" rx="8" ry="4" fill="#7A9472"/>
+                        </g>
+
+                        <!-- GROOM -->
+                        <g transform="translate(82, 58)">
+                            <path d="M12,172 L58,172 L68,148 L48,136 L22,148 Z" fill="#4A0914"/>
+                            <path d="M5,172 L66,172 L56,120 L24,116 Z" fill="url(#groomSherwani)" stroke="#D4AF37" stroke-width="1"/>
+                            <path d="M26,64 C24,84 22,105 22,124 L56,124 C58,104 58,84 54,64 Z" fill="url(#groomSherwani)" stroke="#D4AF37" stroke-width="1.2"/>
+                            <path d="M36,62 L46,62 L44,70 L36,70 Z" fill="url(#goldEmbroidery)"/>
+                            <circle cx="46" cy="78" r="1.6" fill="#F3E5AB"/>
+                            <circle cx="46" cy="88" r="1.6" fill="#F3E5AB"/>
+                            <circle cx="46" cy="98" r="1.6" fill="#F3E5AB"/>
+                            <path d="M48,72 L86,86 L84,95 L44,84 Z" fill="url(#groomSherwani)" stroke="#D4AF37" stroke-width="1"/>
+                            <circle cx="88" cy="90" r="4.5" fill="#E8B89A"/>
+                            <circle cx="41" cy="44" r="14" fill="#E8B89A"/>
+                            <path d="M27,42 C26,28 45,24 53,33 C56,37 54,43 52,44 C50,38 42,36 34,38 C31,42 30,48 33,52 C28,50 27,46 27,42 Z" fill="#1E1618"/>
+                            <path d="M34,51 C39,57 49,56 53,49" fill="none" stroke="#1E1618" stroke-width="2.2" stroke-linecap="round"/>
+                        </g>
+
+                        <!-- SHINING ENGAGEMENT RING SPARKLE IN CENTER -->
+                        <g transform="translate(174, 142)">
+                            <circle cx="0" cy="0" r="4" fill="none" stroke="#FFF2B2" stroke-width="1.8"/>
+                            <polygon points="0,-7 2.5,-4 0,-1.5 -2.5,-4" fill="#FFFFFF"/>
+                            <line x1="0" y1="-13" x2="0" y2="-9" stroke="#D4AF37" stroke-width="1.3"/>
+                            <line x1="-9" y1="-6" x2="-6" y2="-4" stroke="#D4AF37" stroke-width="1.3"/>
+                            <line x1="9" y1="-6" x2="6" y2="-4" stroke="#D4AF37" stroke-width="1.3"/>
+                        </g>
+
+                        <!-- BRIDE -->
+                        <g transform="translate(178, 36)">
+                            <path d="M48,16 C74,24 94,76 104,194 L42,194 C44,124 44,58 48,16 Z" fill="#8B182B" opacity="0.88" stroke="#D4AF37" stroke-width="1.2"/>
+                            <path d="M34,88 L56,88 L88,194 L6,194 Z" fill="url(#brideLehenga)" stroke="#D4AF37" stroke-width="1.3"/>
+                            <line x1="45" y1="88" x2="45" y2="194" stroke="#D4AF37" stroke-width="0.9" stroke-dasharray="3 3"/>
+                            <line x1="40" y1="88" x2="24" y2="194" stroke="#D4AF37" stroke-width="0.9" stroke-dasharray="3 3"/>
+                            <line x1="50" y1="88" x2="68" y2="194" stroke="#D4AF37" stroke-width="0.9" stroke-dasharray="3 3"/>
+                            <path d="M8,186 L86,186 L88,194 L6,194 Z" fill="url(#goldEmbroidery)"/>
+                            <path d="M35,56 L55,56 L57,82 L33,82 Z" fill="#6E1423" stroke="#D4AF37" stroke-width="1"/>
+                            <path d="M38,57 Q45,67 52,57" fill="none" stroke="#FFF0A8" stroke-width="2"/>
+                            <path d="M35,64 L4,104 L9,109 L39,72 Z" fill="#E8B89A"/>
+                            <line x1="8" y1="99" x2="13" y2="104" stroke="#D4AF37" stroke-width="3"/>
+                            <circle cx="44" cy="36" r="13" fill="#E8B89A"/>
+                            <path d="M31,35 C31,20 57,20 57,36 C57,42 54,47 51,48 C52,40 49,31 44,30 C39,31 35,38 35,45 C32,43 31,39 31,35 Z" fill="#1E1618"/>
+                            <path d="M29,34 C31,16 58,16 61,36" fill="none" stroke="url(#goldEmbroidery)" stroke-width="2.5"/>
+                            <circle cx="41" cy="27" r="1.8" fill="#FFF0A8"/>
+                        </g>
+
+                        <!-- Ground Gold Ornate Pedestal Line -->
+                        <line x1="40" y1="230" x2="320" y2="230" stroke="url(#goldEmbroidery)" stroke-width="2"/>
+                    </svg>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 4. DATE, TIME, VENUE & LIVE COUNTDOWN TIMER                           -->
+        <!-- ===================================================================== -->
+        <section class="px-4 py-4 reveal-section">
+            <div class="royal-card royal-card-highlight rounded-3xl p-5 text-center bg-gradient-to-b from-white via-ivory to-ivoryDark">
+                <p class="hi-only font-devanagari text-xs font-bold tracking-wider text-roseDeep mb-2">
+                    मांगलिक कार्यक्रम एवं शुभ मुहूर्त
+                </p>
+                <p class="en-only font-cormorant text-xs font-bold uppercase tracking-widest text-roseDeep mb-2">
+                    Auspicious Date &amp; Time
+                </p>
+
+                <!-- Date & Time Banner -->
+                <div class="py-3.5 px-3 rounded-2xl bg-maroon text-ivory border border-champagne shadow-md">
+                    <h3 class="hi-only font-rozha text-xl sm:text-2xl tracking-wide text-champagneLight">
+                        सोमवार, 14 दिसम्बर 2026
+                    </h3>
+                    <h3 class="en-only font-cinzel text-lg sm:text-xl tracking-wider text-champagneLight">
+                        MONDAY, 14<sup>TH</sup> DECEMBER 2026
+                    </h3>
+
+                    <p class="hi-only font-devanagari text-sm sm:text-base font-semibold text-ivory/95 mt-1">
+                        सायं 6:00 बजे से
+                    </p>
+                    <p class="en-only font-cormorant text-sm sm:text-base font-bold tracking-widest text-ivory/95 mt-1">
+                        6:00 PM ONWARDS
+                    </p>
+                </div>
+
+                <!-- Live Countdown Timer -->
+                <div class="my-5">
+                    <p class="hi-only font-devanagari font-medium text-sm text-charcoal/85 mb-2.5">
+                        शुभ सगाई समारोह में शेष समय...
+                    </p>
+                    <p class="en-only font-cormorant italic font-semibold text-base text-charcoal/85 mb-2.5">
+                        Counting down to the auspicious celebration...
+                    </p>
+
+                    <div id="countdownGrid" class="grid grid-cols-4 gap-2">
+                        <div class="cd-box-reveal rounded-xl bg-white border border-champagne/60 py-2.5 px-1 shadow-sm">
+                            <span id="cd-days" class="block font-rozha text-2xl text-maroon">00</span>
+                            <span class="hi-only font-devanagari text-xs text-charcoal/80 font-bold">दिन</span>
+                            <span class="en-only font-cormorant text-xs text-charcoal/80 font-bold uppercase">Days</span>
+                        </div>
+                        <div class="cd-box-reveal rounded-xl bg-white border border-champagne/60 py-2.5 px-1 shadow-sm">
+                            <span id="cd-hours" class="block font-rozha text-2xl text-maroon">00</span>
+                            <span class="hi-only font-devanagari text-xs text-charcoal/80 font-bold">घंटे</span>
+                            <span class="en-only font-cormorant text-xs text-charcoal/80 font-bold uppercase">Hours</span>
+                        </div>
+                        <div class="cd-box-reveal rounded-xl bg-white border border-champagne/60 py-2.5 px-1 shadow-sm">
+                            <span id="cd-mins" class="block font-rozha text-2xl text-maroon">00</span>
+                            <span class="hi-only font-devanagari text-xs text-charcoal/80 font-bold">मिनट</span>
+                            <span class="en-only font-cormorant text-xs text-charcoal/80 font-bold uppercase">Mins</span>
+                        </div>
+                        <div class="cd-box-reveal rounded-xl bg-white border border-champagne/60 py-2.5 px-1 shadow-sm">
+                            <span id="cd-secs" class="block font-rozha text-2xl text-maroon">00</span>
+                            <span class="hi-only font-devanagari text-xs text-charcoal/80 font-bold">सेकंड</span>
+                            <span class="en-only font-cormorant text-xs text-charcoal/80 font-bold uppercase">Secs</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Venue Details -->
+                <div class="pt-3.5 border-t border-champagne/40">
+                    <div class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-maroon/10 text-maroon mb-1.5">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4"/>
+                        </svg>
+                    </div>
+                    <p class="hi-only font-devanagari text-xs font-bold tracking-wider text-roseDeep">
+                        समारोह स्थल
+                    </p>
+                    <p class="en-only font-cormorant text-xs font-bold uppercase tracking-widest text-roseDeep">
+                        Venue
+                    </p>
+
+                    <h4 class="hi-only font-rozha text-2xl text-maroon mt-0.5">
+                        उदय विला
+                    </h4>
+                    <h4 class="en-only font-cinzel text-xl text-maroon mt-0.5">
+                        UDAY VILLA
+                    </h4>
+
+                    <p class="hi-only font-devanagari font-semibold text-base text-charcoal mt-0.5">
+                        उदय नगर, महाराजपुरा, ग्वालियर (म.प्र.)
+                    </p>
+                    <p class="en-only font-cormorant font-bold text-base text-charcoal mt-0.5">
+                        Uday Nagar, Maharajpura, Gwalior
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 5. वर पक्ष एवं वधू पक्ष / GROOM'S & BRIDE'S SIDE RESIDENCES             -->
+        <!-- ===================================================================== -->
+        <section class="px-4 py-3 reveal-section">
+            <div class="grid grid-cols-2 gap-3">
+                <!-- Groom's Side -->
+                <div class="royal-card rounded-2xl p-3.5 text-center flex flex-col justify-between reveal-slide-left">
+                    <div>
+                        <span class="hi-only inline-block px-3 py-0.5 rounded-full bg-maroon text-champagneLight font-devanagari text-xs font-bold mb-2">
+                            वर पक्ष
+                        </span>
+                        <span class="en-only inline-block px-2.5 py-0.5 rounded-full bg-maroon text-champagneLight font-cormorant text-[11px] font-bold uppercase tracking-wider mb-2">
+                            From Groom's Side
+                        </span>
+
+                        <h4 class="hi-only font-rozha text-lg text-maroon mb-1">
+                            उदय विला
+                        </h4>
+                        <h4 class="en-only font-cinzel text-base text-maroon mb-1">
+                            Uday Villa
+                        </h4>
+
+                        <p class="hi-only font-devanagari font-semibold text-sm text-charcoal leading-relaxed">
+                            उदय नगर, महाराजपुरा, ग्वालियर
+                        </p>
+                        <p class="en-only font-cormorant font-bold text-sm text-charcoal leading-relaxed">
+                            Uday Nagar, Maharajpura, Gwalior
+                        </p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-champagne/30">
+                        <span class="hi-only font-devanagari text-[11px] text-roseDeep font-bold">अधाना एवं गुर्जर परिवार</span>
+                        <span class="en-only font-cormorant text-xs text-roseDeep font-bold">Adhana &amp; Gurjar Family</span>
+                    </div>
+                </div>
+
+                <!-- Bride's Side -->
+                <div class="royal-card rounded-2xl p-3.5 text-center flex flex-col justify-between reveal-slide-right">
+                    <div>
+                        <span class="hi-only inline-block px-3 py-0.5 rounded-full bg-dustyRose/35 text-maroon font-devanagari text-xs font-bold mb-2">
+                            वधू पक्ष
+                        </span>
+                        <span class="en-only inline-block px-2.5 py-0.5 rounded-full bg-dustyRose/35 text-maroon font-cormorant text-[11px] font-bold uppercase tracking-wider mb-2">
+                            From Bride's Side
+                        </span>
+
+                        <h4 class="hi-only font-rozha text-lg text-maroon mb-1">
+                            ओहदपुर
+                        </h4>
+                        <h4 class="en-only font-cinzel text-base text-maroon mb-1">
+                            Ohadpur
+                        </h4>
+
+                        <p class="hi-only font-devanagari font-semibold text-sm text-charcoal leading-relaxed">
+                            ओहदपुर, ग्वालियर
+                        </p>
+                        <p class="en-only font-cormorant font-bold text-sm text-charcoal leading-relaxed">
+                            Ohadpur, Gwalior
+                        </p>
+                    </div>
+                    <div class="mt-3 pt-2 border-t border-champagne/30">
+                        <span class="hi-only font-devanagari text-[11px] text-roseDeep font-bold">कंसाना परिवार</span>
+                        <span class="en-only font-cormorant text-xs text-roseDeep font-bold">Kansana Family</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 6. स्वागताकांक्षी / R.S.V.P. FAMILY DIRECTORY (SINGLE-LINE NAMES/TITLES) -->
+        <!-- ===================================================================== -->
+        <section class="px-4 py-4 reveal-section">
+            <div class="royal-card rounded-3xl px-3.5 py-5">
+                <div class="text-center mb-4">
+                    <span class="hi-only font-devanagari text-xs font-bold text-roseDeep">
+                        दर्शनाभिलाषी एवं
+                    </span>
+                    <span class="en-only font-cormorant text-xs font-bold uppercase tracking-widest text-roseDeep">
+                        With Best Compliments From
+                    </span>
+
+                    <h3 class="hi-only font-rozha text-2xl sm:text-[26px] text-maroon tracking-wide mt-0.5">
+                        स्वागताकांक्षी
+                    </h3>
+                    <h3 class="en-only font-cinzel text-2xl text-maroon tracking-wider mt-0.5">
+                        R.S.V.P.
+                    </h3>
+                    <div class="w-20 h-[1px] bg-champagne mx-auto mt-2"></div>
+                </div>
+
+                <!-- HINDI DIRECTORY: Every Full Name & Work Title on Single Line (nowrap) + अंश -->
+                <div class="hi-only space-y-2.5 text-center font-devanagari text-charcoal">
+                    <div class="p-3 rounded-xl bg-ivoryDark/80 border border-champagne/35 reveal-stagger space-y-2">
+                        <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                            <span class="nowrap-name font-bold text-maroonDark">राजवीर सिंह</span>
+                            <span class="nowrap-title font-medium text-charcoal/85">(संस्थापक, परमहंस कॉलेज)</span>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                            <span class="nowrap-name font-bold text-maroonDark">राकेश गुर्जर</span>
+                            <span class="nowrap-title font-medium text-charcoal/85">(प्रॉपर्टी डीलर)</span>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                            <span class="nowrap-name font-bold text-maroonDark">पुष्पेंद्र गुर्जर</span>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                            <span class="nowrap-name font-bold text-maroonDark">अजीत सिंह</span>
+                            <span class="nowrap-title font-medium text-charcoal/85">(निदेशक, परमहंस कॉलेज)</span>
+                        </div>
+                    </div>
+
+                    <div id="moreRsvpListHi" class="space-y-2.5 pt-0.5 transition-all duration-500">
+                        <div class="p-3 rounded-xl bg-white/85 border border-champagne/30 reveal-stagger space-y-2">
+                            <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                                <span class="nowrap-name font-bold text-maroonDark">श्रीमती प्रीती - योगेंद्र मवाई</span>
+                                <span class="nowrap-title font-medium text-charcoal/85">(टी.आई., म.प्र. पुलिस)</span>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                                <span class="nowrap-name font-bold text-maroonDark">श्रीमती निकिता - मस्तराम सिंह</span>
+                                <span class="nowrap-title font-medium text-charcoal/85">(तहसीलदार, म.प्र. शासन)</span>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                                <span class="nowrap-name font-bold text-maroonDark">सरजीत सिंह</span>
+                                <span class="nowrap-title font-medium text-charcoal/85">(प्रॉपर्टी डीलर)</span>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                                <span class="nowrap-name font-bold text-maroonDark">रूबी - हनुमंत कंसाना</span>
+                                <span class="nowrap-title font-medium text-charcoal/85">(शासकीय शिक्षक)</span>
+                            </div>
+                        </div>
+
+                        <div class="p-3 rounded-xl bg-ivoryDark/65 border border-champagne/30 reveal-stagger space-y-2">
+                            <div class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+                                <span class="inline-flex items-center gap-1 whitespace-nowrap">
+                                    <span class="nowrap-name font-bold text-maroonDark">कपिल सिंह</span>
+                                    <span class="nowrap-title font-medium text-charcoal/85">(एम.बी.बी.एस.)</span>
+                                </span>
+                                <span class="text-champagneDark">&bull;</span>
+                                <span class="nowrap-name font-bold text-maroonDark">हरेंद्र सिंह</span>
+                                <span class="text-champagneDark">&bull;</span>
+                                <span class="inline-flex items-center gap-1 whitespace-nowrap">
+                                    <span class="nowrap-name font-bold text-maroonDark">रौनक सिंह</span>
+                                    <span class="nowrap-title font-medium text-charcoal/85">(एम.बी.बी.एस.)</span>
+                                </span>
+                            </div>
+                            <p class="nowrap-name font-bold text-maroon tracking-wide">
+                                नितिन, जतिन, अंश, पीयूष, परम
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- ENGLISH DIRECTORY: Every Full Name & Work Title on Single Line (nowrap) + Ansh -->
+                <div class="en-only space-y-2.5 text-center font-cormorant text-charcoal">
+                    <div class="p-3 rounded-xl bg-ivoryDark/80 border border-champagne/35 reveal-stagger space-y-2">
+                        <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                            <span class="nowrap-name font-bold text-maroonDark">Rajveer Singh</span>
+                            <span class="nowrap-title font-semibold text-charcoal/85">(Founder Paramhans College)</span>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                            <span class="nowrap-name font-bold text-maroonDark">Rakesh Gurjar</span>
+                            <span class="nowrap-title font-semibold text-charcoal/85">(Property Dealer)</span>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                            <span class="nowrap-name font-bold text-maroonDark">Pushpendra Gurjar</span>
+                        </div>
+                        <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                            <span class="nowrap-name font-bold text-maroonDark">Ajeet Singh</span>
+                            <span class="nowrap-title font-semibold text-charcoal/85">(Director Paramhans College)</span>
+                        </div>
+                    </div>
+
+                    <div id="moreRsvpListEn" class="space-y-2.5 pt-0.5 transition-all duration-500">
+                        <div class="p-3 rounded-xl bg-white/85 border border-champagne/30 reveal-stagger space-y-2">
+                            <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                                <span class="nowrap-name font-bold text-maroonDark">Smt. Preeti - Yogendra Mawai</span>
+                                <span class="nowrap-title font-semibold text-charcoal/85">(T.I.M.P. Police)</span>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                                <span class="nowrap-name font-bold text-maroonDark">Smt. Nikita - Mastram Singh</span>
+                                <span class="nowrap-title font-semibold text-charcoal/85">(Tehsildar, M.P. Govt.)</span>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                                <span class="nowrap-name font-bold text-maroonDark">Sarjeet Singh</span>
+                                <span class="nowrap-title font-semibold text-charcoal/85">(Property Dealer)</span>
+                            </div>
+                            <div class="flex flex-wrap items-center justify-center gap-x-1.5 gap-y-0.5">
+                                <span class="nowrap-name font-bold text-maroonDark">Ruby - Hanumant Kansana</span>
+                                <span class="nowrap-title font-semibold text-charcoal/85">(Govt. Teacher)</span>
+                            </div>
+                        </div>
+
+                        <div class="p-3 rounded-xl bg-ivoryDark/65 border border-champagne/30 reveal-stagger space-y-2">
+                            <div class="flex flex-wrap items-center justify-center gap-x-2 gap-y-1">
+                                <span class="inline-flex items-center gap-1 whitespace-nowrap">
+                                    <span class="nowrap-name font-bold text-maroonDark">Kapil Singh</span>
+                                    <span class="nowrap-title font-semibold text-charcoal/85">(MBBS)</span>
+                                </span>
+                                <span class="text-champagneDark">&bull;</span>
+                                <span class="nowrap-name font-bold text-maroonDark">Harendra Singh</span>
+                                <span class="text-champagneDark">&bull;</span>
+                                <span class="inline-flex items-center gap-1 whitespace-nowrap">
+                                    <span class="nowrap-name font-bold text-maroonDark">Raunak Singh</span>
+                                    <span class="nowrap-title font-semibold text-charcoal/85">(MBBS)</span>
+                                </span>
+                            </div>
+                            <p class="nowrap-name font-bold text-maroon tracking-wide">
+                                Nitin, Jatin, Ansh, Piyush, Param
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="text-center mt-3.5">
+                    <button id="toggleRsvpDirBtn" class="font-devanagari text-xs font-bold text-maroon underline decoration-champagne underline-offset-4">
+                        सूची संक्षिप्त करें ▲
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===================================================================== -->
+        <!-- 7. ROYAL ORNAMENTAL FOOTER                                            -->
+        <!-- ===================================================================== -->
+        <footer class="px-4 pt-6 pb-8 text-center reveal-section">
+            <div class="flex items-center justify-center gap-3 mb-3">
+                <span class="h-[1px] w-14 bg-gradient-to-r from-transparent to-champagne"></span>
+                <span class="text-champagneDark text-sm">✦</span>
+                <span class="h-[1px] w-14 bg-gradient-to-l from-transparent to-champagne"></span>
+            </div>
+
+            <div class="hi-only space-y-1">
+                <p class="font-devanagari font-semibold text-sm text-charcoal/85">
+                    आपके स्नेह एवं आशीर्वाद की अभिलाषी
+                </p>
+                <p class="font-rozha text-2xl text-maroon">
+                    अधाना एवं कंसाना परिवार
+                </p>
+                <p class="font-devanagari text-xs font-semibold text-charcoal/70 pt-1">
+                    रणजीत एवं दिव्या &bull; १४ दिसम्बर २०२६ &bull; ग्वालियर
+                </p>
+            </div>
+
+            <div class="en-only space-y-1">
+                <p class="font-cormorant italic font-semibold text-base text-charcoal/85">
+                    Awaiting the honour of your gracious presence
+                </p>
+                <p class="font-cinzel text-lg text-maroon">
+                    Adhana &amp; Kansana Family
+                </p>
+                <p class="font-cormorant text-xs font-bold uppercase tracking-widest text-charcoal/70 pt-1">
+                    Ranjeet &amp; Divya &bull; 14 Dec 2026 &bull; Gwalior
+                </p>
+            </div>
+        </footer>
+    </main>
+
+    <!-- ===================================================================== -->
+    <!-- INTERACTIVE JAVASCRIPT ENGINE                                         -->
+    <!-- ===================================================================== -->
+    <script>
+        /**
+         * 1. AMBIENT INDIAN CEREMONIAL SYNTHESIZER (WEB AUDIO API)
+         */
+        class CeremonialMusicEngine {
+            constructor() {
+                this.ctx = null;
+                this.isPlaying = false;
+                this.intervalId = null;
+                this.masterGain = null;
+                this.notes = [261.63, 293.66, 329.63, 369.99, 392.00, 440.00, 493.88, 523.25];
+            }
+
+            start() {
+                if (this.isPlaying) return;
+                try {
+                    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+                    if (!this.ctx) {
+                        this.ctx = new AudioCtx();
+                        this.masterGain = this.ctx.createGain();
+                        this.masterGain.gain.setValueAtTime(0.16, this.ctx.currentTime);
+                        this.masterGain.connect(this.ctx.destination);
+                    }
+                    if (this.ctx.state === 'suspended') {
+                        this.ctx.resume();
+                    }
+                    this.isPlaying = true;
+                    this.updateUI(true);
+
+                    this.pluckNote(261.63, 2.8);
+                    setTimeout(() => this.pluckNote(329.63, 2.8), 220);
+                    setTimeout(() => this.pluckNote(392.00, 3.2), 440);
+
+                    let step = 0;
+                    const pattern = [0, 2, 4, 6, 7, 6, 4, 2, 1, 3, 4, 2];
+                    this.intervalId = setInterval(() => {
+                        if (!this.isPlaying) return;
+                        const noteFreq = this.notes[pattern[step % pattern.length]];
+                        this.pluckNote(noteFreq, 2.6);
+                        if (step % 4 === 0) {
+                            this.pluckNote(130.81, 3.8, 0.25);
+                        }
+                        step++;
+                    }, 1850);
+                } catch (e) {
+                    console.warn('Web Audio not supported or blocked:', e);
+                }
+            }
+
+            pluckNote(freq, duration = 2.5, volMultiplier = 0.55) {
+                if (!this.ctx || !this.isPlaying) return;
+                const now = this.ctx.currentTime;
+                const osc = this.ctx.createOscillator();
+                const shimmerOsc = this.ctx.createOscillator();
+                const gain = this.ctx.createGain();
+
+                osc.type = 'sine';
+                osc.frequency.setValueAtTime(freq, now);
+
+                shimmerOsc.type = 'triangle';
+                shimmerOsc.frequency.setValueAtTime(freq * 2, now);
+
+                const shimmerGain = this.ctx.createGain();
+                shimmerGain.gain.setValueAtTime(0.08 * volMultiplier, now);
+                shimmerGain.gain.exponentialRampToValueAtTime(0.0001, now + duration * 0.7);
+
+                gain.gain.setValueAtTime(0.001, now);
+                gain.gain.linearRampToValueAtTime(0.28 * volMultiplier, now + 0.06);
+                gain.gain.exponentialRampToValueAtTime(0.0001, now + duration);
+
+                osc.connect(gain);
+                shimmerOsc.connect(shimmerGain);
+                shimmerGain.connect(gain);
+                gain.connect(this.masterGain);
+
+                osc.start(now);
+                shimmerOsc.start(now);
+                osc.stop(now + duration);
+                shimmerOsc.stop(now + duration);
+            }
+
+            stop() {
+                this.isPlaying = false;
+                if (this.intervalId) {
+                    clearInterval(this.intervalId);
+                    this.intervalId = null;
+                }
+                this.updateUI(false);
+            }
+
+            toggle() {
+                if (this.isPlaying) {
+                    this.stop();
+                } else {
+                    this.start();
+                }
+            }
+
+            updateUI(active) {
+                const bars = document.querySelectorAll('#musicBars span');
+                const btn = document.getElementById('musicToggleBtn');
+                if (active) {
+                    btn.classList.add('shadow-gold-glow');
+                    bars.forEach((b, idx) => {
+                        b.style.animation = `sealPulse ${0.6 + idx * 0.15}s infinite alternate`;
+                        b.style.opacity = '1';
+                    });
+                } else {
+                    btn.classList.remove('shadow-gold-glow');
+                    bars.forEach((b) => {
+                        b.style.animation = 'none';
+                        b.style.height = '4px';
+                        b.style.opacity = '0.55';
+                    });
+                }
+            }
+        }
+
+        const musicEngine = new CeremonialMusicEngine();
+
+        /**
+         * 2. TOUCH-ANYWHERE SILK RIBBON UNTYING & 3D PALACE GATE OPENING HANDLER
+         */
+        const splashScreen = document.getElementById('splashScreen');
+        const musicToggleBtn = document.getElementById('musicToggleBtn');
+        let gateHasOpened = false;
+
+        function createTouchShimmerBurst(x, y) {
+            const burst = document.createElement('div');
+            burst.className = 'touch-shimmer-burst';
+            burst.style.left = `${x}px`;
+            burst.style.top = `${y}px`;
+            document.body.appendChild(burst);
+            setTimeout(() => burst.remove(), 1000);
+        }
+
+        function handleEntranceInteraction(e) {
+            if (gateHasOpened) return;
+            gateHasOpened = true;
+
+            let clientX = window.innerWidth / 2;
+            let clientY = window.innerHeight / 2;
+            if (e && e.touches && e.touches.length > 0) {
+                clientX = e.touches[0].clientX;
+                clientY = e.touches[0].clientY;
+            } else if (e && typeof e.clientX === 'number') {
+                clientX = e.clientX;
+                clientY = e.clientY;
+            }
+
+            createTouchShimmerBurst(clientX, clientY);
+            splashScreen.classList.add('splash-opened');
+            musicEngine.start();
+
+            setTimeout(() => {
+                splashScreen.style.display = 'none';
+                triggerScrollReveals();
+            }, 1900);
+        }
+
+        splashScreen.addEventListener('click', handleEntranceInteraction);
+        splashScreen.addEventListener('touchstart', handleEntranceInteraction, { passive: true });
+
+        musicToggleBtn.addEventListener('click', () => {
+            musicEngine.toggle();
+        });
+
+        /**
+         * 3. BILINGUAL SWITCHER (HINDI <-> ENGLISH)
+         */
+        let currentLang = 'hi';
+        const langToggleBtn = document.getElementById('langToggleBtn');
+        const langPillHi = document.getElementById('langPillHi');
+        const langPillEn = document.getElementById('langPillEn');
+
+        function updateToggleDirectoryLabel() {
+            const btn = document.getElementById('toggleRsvpDirBtn');
+            if (currentLang === 'hi') {
+                btn.textContent = dirExpanded ? 'सूची संक्षिप्त करें ▲' : 'सभी स्वागताकांक्षी देखें ▼';
+            } else {
+                btn.textContent = dirExpanded ? 'Show Less ▲' : 'View Full R.S.V.P. List ▼';
+            }
+        }
+
+        langToggleBtn.addEventListener('click', () => {
+            currentLang = currentLang === 'hi' ? 'en' : 'hi';
+            document.documentElement.lang = currentLang;
+
+            if (currentLang === 'hi') {
+                document.body.classList.remove('lang-en');
+                document.body.classList.add('lang-hi');
+                langPillHi.className = 'px-2 py-0.5 rounded-full bg-maroon text-champagneLight transition-colors';
+                langPillEn.className = 'px-2 py-0.5 rounded-full text-maroon transition-colors';
+            } else {
+                document.body.classList.remove('lang-hi');
+                document.body.classList.add('lang-en');
+                langPillEn.className = 'px-2 py-0.5 rounded-full bg-maroon text-champagneLight transition-colors';
+                langPillHi.className = 'px-2 py-0.5 rounded-full text-maroon transition-colors';
+            }
+
+            updateCountdown();
+            updateToggleDirectoryLabel();
+        });
+
+        /**
+         * 4. LIVE COUNTDOWN TIMER TO DECEMBER 14, 2026 AT 6:00 PM IST
+         */
+        const targetDate = new Date('2026-12-14T18:00:00+05:30').getTime();
+
+        function formatDigitsForLang(numStr) {
+            if (currentLang !== 'hi') return String(numStr);
+            const devanagariDigits = ['०', '१', '२', '३', '४', '५', '६', '७', '८', '९'];
+            return String(numStr).replace(/\d/g, d => devanagariDigits[d]);
+        }
+
+        function updateCountdown() {
+            const now = new Date().getTime();
+            const diff = targetDate - now;
+
+            if (diff <= 0) {
+                const msg = currentLang === 'hi'
+                    ? '✨ शुभ सगाई समारोह प्रारम्भ हो चुका है! ✨'
+                    : '✨ The Engagement Ceremony Has Begun! ✨';
+                document.getElementById('countdownGrid').innerHTML = `
+                    <div class="col-span-4 py-3 px-4 rounded-xl bg-maroon text-champagneLight font-rozha text-base tracking-wide">
+                        ${msg}
+                    </div>
+                `;
+                return;
+            }
+
+            const days = Math.floor(diff / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((diff % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const mins = Math.floor((diff % (1000 * 60 * 60)) / (1000 * 60));
+            const secs = Math.floor((diff % (1000 * 60)) / 1000);
+
+            document.getElementById('cd-days').textContent = formatDigitsForLang(String(days).padStart(2, '0'));
+            document.getElementById('cd-hours').textContent = formatDigitsForLang(String(hours).padStart(2, '0'));
+            document.getElementById('cd-mins').textContent = formatDigitsForLang(String(mins).padStart(2, '0'));
+            document.getElementById('cd-secs').textContent = formatDigitsForLang(String(secs).padStart(2, '0'));
+        }
+        updateCountdown();
+        setInterval(updateCountdown, 1000);
+
+        /**
+         * 5. COLLAPSIBLE स्वागताकांक्षी / R.S.V.P. FAMILY DIRECTORY
+         */
+        const toggleRsvpDirBtn = document.getElementById('toggleRsvpDirBtn');
+        const moreRsvpListHi = document.getElementById('moreRsvpListHi');
+        const moreRsvpListEn = document.getElementById('moreRsvpListEn');
+        let dirExpanded = true;
+
+        toggleRsvpDirBtn.addEventListener('click', () => {
+            dirExpanded = !dirExpanded;
+            if (dirExpanded) {
+                moreRsvpListHi.classList.remove('hidden');
+                moreRsvpListEn.classList.remove('hidden');
+            } else {
+                moreRsvpListHi.classList.add('hidden');
+                moreRsvpListEn.classList.add('hidden');
+            }
+            updateToggleDirectoryLabel();
+        });
+
+        /**
+         * 6. RICH SCROLL-TRIGGERED REVEALS, PROGRESS RIBBON & 3D DEPTH PARALLAX
+         */
+        function triggerScrollReveals() {
+            const sections = document.querySelectorAll('.reveal-section');
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('visible');
+                    }
+                });
+            }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
+
+            sections.forEach(sec => observer.observe(sec));
+        }
+
+        let scrollTicking = false;
+        function updateScrollAnimations() {
+            const scrollY = window.scrollY || window.pageYOffset;
+            const docHeight = Math.max(1, document.documentElement.scrollHeight - window.innerHeight);
+            const scrollPercent = Math.min(100, Math.max(0, (scrollY / docHeight) * 100));
+
+            // 1. Update Golden Scroll Progress Ribbon
+            const progressBar = document.getElementById('scrollProgressBar');
+            if (progressBar) {
+                progressBar.style.width = `${scrollPercent}%`;
+            }
+
+            // 2. Scroll-Driven Corner Mandala Rotation & Bloom
+            const angle = scrollY * 0.22;
+            const scale = 1 + Math.sin(scrollY * 0.008) * 0.08;
+            const cornerConfigs = [
+                { id: 'cornerMandalaTL', dir: 1 },
+                { id: 'cornerMandalaTR', dir: -1 },
+                { id: 'cornerMandalaBL', dir: -1 },
+                { id: 'cornerMandalaBR', dir: 1 }
+            ];
+            cornerConfigs.forEach(cfg => {
+                const el = document.getElementById(cfg.id);
+                if (el) {
+                    el.style.transform = `rotate(${(angle * cfg.dir).toFixed(1)}deg) scale(${scale.toFixed(3)})`;
+                }
+            });
+
+            // 3. 3D Depth Tilt & Parallax on Couple Ring-Ceremony Illustration
+            const illus = document.getElementById('illustrationContainer');
+            if (illus) {
+                const rect = illus.getBoundingClientRect();
+                const windowH = window.innerHeight;
+                if (rect.top < windowH && rect.bottom > 0) {
+                    const progress = (windowH - rect.top) / (windowH + rect.height);
+                    const offset = (progress - 0.5) * -16;
+                    const tiltX = (progress - 0.5) * 6;
+                    illus.style.transform = `perspective(700px) translateY(${offset.toFixed(1)}px) rotateX(${tiltX.toFixed(2)}deg)`;
+                }
+            }
+
+            scrollTicking = false;
+        }
+
+        window.addEventListener('scroll', () => {
+            if (!scrollTicking) {
+                window.requestAnimationFrame(updateScrollAnimations);
+                scrollTicking = true;
+            }
+        }, { passive: true });
+
+        window.addEventListener('load', () => {
+            triggerScrollReveals();
+            updateScrollAnimations();
+        });
+    </script>
+</body>
+</html>
